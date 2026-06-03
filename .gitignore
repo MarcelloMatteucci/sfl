@@ -24,6 +24,7 @@ x86/
 apps/**
 !apps/**/
 !apps/**/*.*
+apps/**/*.o
 apps/**/*.out
 
 # Logs / temporary files
