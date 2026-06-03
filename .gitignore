@@ -1,2 +1,34 @@
+# Build folders
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Compiled outputs
+*.out
 *.o
-!*.*
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+*.ilk
+
+# Extensionless generated executables inside apps/
+apps/**
+!apps/**/
+!apps/**/*.*
+apps/**/*.out
+
+# Logs / temporary files
+*.log
+*.tmp
+
+# Editor
+.vscode/
